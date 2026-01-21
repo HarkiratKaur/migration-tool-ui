@@ -1,0 +1,154 @@
+/* Step Navigation */
+.step-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 20px 0;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  opacity: 0.5;
+}
+
+.step.active {
+  opacity: 1;
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.step.active .step-number {
+  background-color: #1976d2;
+  color: white;
+}
+
+.step-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.step-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.step-subtitle {
+  font-size: 12px;
+  color: #666;
+}
+
+.content-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* General subtitle styling (non-bold, small margin) */
+.subtitle {
+  margin: 4px 0 12px 0; /* top 4px, bottom 12px */
+  font-weight: normal;
+  color: #555;
+}
+
+/* Reduce gaps for mat-card sections */
+.mat-card.section {
+  padding: 16px;          /* control internal spacing */
+  margin-bottom: 16px;    /* space between cards */
+}
+
+/* Headings inside mat-card */
+.mat-card.section h3 {
+  margin: 0 0 8px 0;      /* remove top margin, small bottom margin */
+}
+
+/* Remove large margins for top-level h2 */
+h2 {
+  margin: 16px 0 8px 0;   /* smaller top and bottom margin */
+}
+
+/* Rows inside Add Location card */
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;              /* less spacing between input, checkboxes, button */
+  flex-wrap: wrap;
+}
+
+/* Make location input smaller */
+.row .full-width {
+  width: 200px;
+}
+
+/* Tables full width with compact spacing */
+table.full-width {
+  width: 100%;
+  margin-top: 8px;        /* less top spacing */
+}
+
+mat-form-field.full-width {
+  width: 100%;
+  margin-bottom: 8px;     /* less space below input */
+}
+
+/* Make Location Name input bigger */
+.location-input {
+  flex: 1 1 300px; /* input grows to fill available space, min 300px */
+  min-width: 300px; /* don't shrink too small */
+}
+
+mat-checkbox {
+  margin-top: 0; /* vertically align checkboxes */
+}
+
+/* File name display */
+.file-name {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* Table header styling */
+.mat-mdc-header-cell {
+  font-weight: 600;
+  color: #666;
+  font-size: 12px;
+}
+
+/* Button styling */
+button[mat-stroked-button] {
+  border-color: #ddd;
+  color: #666;
+}
+
+/* Continue button section */
+.continue-section {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+  padding: 20px 0;
+}
+
+.continue-button {
+  background-color: #4caf50 !important;
+  color: white !important;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 500;
+}
